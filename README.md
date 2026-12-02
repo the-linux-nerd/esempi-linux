@@ -43,6 +43,7 @@ Esempi e comandi delle puntate GNU/Linux del canale YouTube [The Linux Nerd](htt
 - 22/10/2026 [redirezione avanzata in bash](https://www.youtube.com/watch?v=cRgHsqAabn4) — [`comandi/redirezione-avanzata`](comandi/redirezione-avanzata)
 - 09/11/2026 [pico e nano, gli editor leggeri](https://www.youtube.com/watch?v=z1H4_-dx_iU) — [`comandi/pico-nano`](comandi/pico-nano)
 - 17/11/2026 [capire il DNS con dig e nslookup](https://www.youtube.com/watch?v=y4gnJ2fDN-4) — [`comandi/dns`](comandi/dns)
+- 02/12/2026 [esplorare la rete con ip, ping e traceroute](https://www.youtube.com/watch?v=kh51_akF0VA) — [`comandi/ip`](comandi/ip)
 
 ## sistema
 
