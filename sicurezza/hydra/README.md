@@ -1,5 +1,11 @@
 # hydra
 
+## installazione
+
+```
+sudo apt install hydra
+```
+
 ## attacco a forza bruta di un form HTML
 
 ```

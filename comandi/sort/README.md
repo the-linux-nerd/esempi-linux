@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=72PLwNksjBk) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-ordinare-i-dati-con-sort/)
 
+## installazione
+
+```
+sudo apt install coreutils gawk
+```
+di solito è già installato: fa parte di coreutils.
+
 Ordina le righe di un file o di un output, in ordine alfabetico o numerico.
 Non modifica il file: ordina solo quello che esce a schermo.
 

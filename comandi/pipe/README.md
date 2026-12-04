@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=8WDwPA0Jijg) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-concatenazione-delloutput-dei-comandi/)
 
+## installazione
+
+```
+sudo apt install coreutils
+```
+di solito è già installato: fa parte di coreutils.
+
 La pipe (il simbolo |) collega l'output di un comando all'input del comando successivo.
 Si possono concatenare anche più comandi.
 

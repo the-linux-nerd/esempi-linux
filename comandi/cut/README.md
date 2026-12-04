@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=NLTLvPZGC0w) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-tagliare-le-stringhe-con-cut/)
 
+## installazione
+
+```
+sudo apt install coreutils
+```
+di solito è già installato: fa parte di coreutils.
+
 Taglia e preleva porzioni dalle righe di un file, ragionando riga per riga.
 Si può lavorare per byte, per caratteri o per campi separati da un delimitatore (di default la tabulazione).
 

@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=JDDii9kccHw) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-rtfm-read-the-fantastic-manpage/)
 
+## installazione
+
+```
+sudo apt install man-db manpages-dev
+```
+manpages-dev serve per le pagine della sezione 3 (man 3 printf).
+
 Il comando man mostra il manuale di un comando. Il manuale è diviso in sezioni (volumi):
 la 1 contiene i comandi, la 3 le chiamate di libreria per i programmatori.
 Si scorre con le frecce o PagUp/PagDown e si esce con q.

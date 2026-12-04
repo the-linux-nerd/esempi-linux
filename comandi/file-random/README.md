@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=9wKwFusATgg) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-creare-file-random-di-dimensioni-date/)
 
+## installazione
+
+```
+sudo apt install coreutils
+```
+di solito è già installato: fa parte di coreutils.
+
 Il file speciale /dev/random produce dati casuali.
 Combinato con head e con la redirezione, permette di creare un file di prova di una dimensione precisa.
 

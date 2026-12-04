@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=BNs_g3Uad00) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-installiamo-kali-linux/)
 
+## installazione
+
+```
+sudo apt install virtualbox virtualbox-qt
+```
+l'ISO di Kali Linux si scarica da kali.org, sezione download.
+
 Kali Linux è la distribuzione specializzata in sicurezza informatica. In questa puntata la installiamo
 in una macchina virtuale con VirtualBox: è tutta grafica, quindi qui ci sono le impostazioni usate
 nel video, non i comandi. Il percorso è quello della puntata su Debian, di cui Kali è una derivata.

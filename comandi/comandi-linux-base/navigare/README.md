@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=zVCxeEhV9cU) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-come-spostarsi-fra-le-cartelle/)
 
+## installazione
+
+```
+sudo apt install coreutils
+```
+di solito è già installato: fa parte di coreutils.
+
 Per spostarsi fra le cartelle bastano pochi comandi: pwd, cd e ls.
 Il file system parte dalla radice /, che contiene tutte le altre cartelle.
 

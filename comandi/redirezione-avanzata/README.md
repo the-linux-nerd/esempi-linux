@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=cRgHsqAabn4) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-redirezione-avanzata-in-bash/)
 
+## installazione
+
+```
+sudo apt install bash coreutils findutils util-linux
+```
+di solito è già installato: su è in util-linux, find in findutils.
+
 Ogni programma nasce con tre canali aperti: 0 è lo standard input ( la tastiera ),
 1 lo standard output e 2 lo standard error ( tutti e due lo schermo ).
 Con la redirezione li mandiamo dove vogliamo.

@@ -1,5 +1,12 @@
 📺 [il video su YouTube](https://www.youtube.com/watch?v=DCwXB9AqPNQ) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-monitorare-i-file-con-entr/)
 
+## installazione
+
+```
+sudo apt install entr cowsay procps
+```
+cowsay installa il comando in /usr/games.
+
 entr
 ====
 Questo comando monitora un file o una cartella e lancia un comando quando il file o la cartella

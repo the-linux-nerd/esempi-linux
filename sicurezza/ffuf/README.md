@@ -1,5 +1,12 @@
 # ffuf
 
+## installazione
+
+```
+sudo apt install ffuf bind9-host
+```
+il file subdomains.txt è una wordlist di sottodomini, da procurarsi a parte.
+
 ## trovare i sottodomini attivi di un dominio
 
 ```

@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=su0yByMZbAY) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-macchine-virtuali-con-qemu/)
 
+## installazione
+
+```
+sudo apt install qemu-system-x86 qemu-utils
+```
+l'ISO del sistema da installare (qui Arch Linux) si scarica a parte dal sito della distribuzione.
+
 ## creazione del disco virtuale
 
 ```

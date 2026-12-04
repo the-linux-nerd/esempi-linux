@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=uWfAylr3mko) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-sincronizzare-file-e-cartelle-con-rsync/)
 
+## installazione
+
+```
+sudo apt install rsync openssh-client
+```
+openssh-client serve per l'esempio con la copia verso un'altra macchina.
+
 opzione    | significato
 -----------|-----------------------
 -a         | archivia (mantiene tutte le proprietà dei file sorgenti) equivale a -rlptgoD

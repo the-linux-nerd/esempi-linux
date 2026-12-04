@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=z1H4_-dx_iU) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-pico-e-nano-gli-editor-leggeri/)
 
+## installazione
+
+```
+sudo apt install nano coreutils
+```
+pico è un collegamento a nano, di solito già installato.
+
 pico è l'editor nato con il client di posta Pine; nano è il suo clone libero, con gli stessi tasti.
 Su Debian e derivate pico è un collegamento a nano gestito dalle alternative: tutto quello che segue vale per tutti e due.
 
