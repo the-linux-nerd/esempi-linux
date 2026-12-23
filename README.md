@@ -64,6 +64,7 @@ Esempi e comandi delle puntate GNU/Linux del canale YouTube [The Linux Nerd](htt
 - 31/07/2023 [come generare una password sicura con pwgen](https://www.youtube.com/watch?v=4KtnBZIkU24) — [`sicurezza/pwgen`](sicurezza/pwgen)
 - 28/12/2023 [crittografare un file con GPG](https://www.youtube.com/watch?v=xrQyKMrtj7M) — [`sicurezza/gpg`](sicurezza/gpg)
 - 22/10/2025 [installiamo Kali Linux](https://www.youtube.com/watch?v=BNs_g3Uad00) — [`sicurezza/kali-linux`](sicurezza/kali-linux)
+- 23/12/2026 [navigare anonimi con Riseup VPN](https://www.youtube.com/watch?v=HqkU3lXG5i0) — [`sicurezza/riseup`](sicurezza/riseup)
 
 ## retrocomputing
 
